@@ -10,7 +10,7 @@ MarkupSafe==3.0.3
 mdurl==0.1.2
 packaging==25.0
 phonenumbers==9.0.20
-pycountry==24.6.1
+pycountry==26.2.16
 pydantic==2.12.5
 pydantic-extra-types==2.10.6
 pydantic_core==2.41.5
